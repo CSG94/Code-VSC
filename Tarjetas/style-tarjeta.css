@@ -1,0 +1,32 @@
+        .tarjeta {
+            display: flex; /* Para alinear los elementos en fila */
+            border-radius: 20px;
+            border: 2px solid hsl(0, 0%, 0%); /* Borde de la tarjeta */
+            width: 600px; /* Ancho de la tarjeta */
+            height: 300px; /* Largo de la tarjeta */
+            margin: 5px; /* Espacio alrededor de la tarjeta */
+            overflow: hidden; /* Para que la imagen no se salga */
+            background-image: linear-gradient(rgba(241, 139, 139, 0), rgba(0, 0, 0, 0)),url(diseñito.png); /* Fondo blanco semitransparente */
+}
+        .tarjeta .imagen img{
+            width: 100%; /* Que la imagen ocupe el ancho de la caja */
+            height: 50%; 
+            border-radius: 10px 10px 0 0; /* Bordes redondeados en la parte superior */
+        }
+        /* Título */
+        .tarjeta .contenido h2 {
+            margin-top: 0;
+        }   
+        /* Título, Puesto, Empresa, etc. */
+        .tarjeta .contenido h2,
+        .tarjeta .contenido p {
+            font-style: times new roman, serif;
+            color: rgb(236, 236, 236);
+            margin-bottom: 5px;
+        }   
+        .tarjeta .contenido h2 {
+            font-size: 1.5em;
+        }
+        .tarjeta .contenido p {
+            font-size: 1.1em;
+        }
